@@ -1,0 +1,6 @@
+{
+  "name": "Gospel Piano Studio",
+  "description": "An intelligent gospel piano learning studio with real-time chord detection, transposition, synchronized lyrics, interactive dual-hand piano keyboard, beat-first chord timeline, practice check, MIDI and play-along video export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
